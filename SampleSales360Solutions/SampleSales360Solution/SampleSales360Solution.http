@@ -1,0 +1,6 @@
+@SampleSales360Solution_HostAddress = http://localhost:5208
+
+GET {{SampleSales360Solution_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
